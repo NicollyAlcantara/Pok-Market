@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>PokéMarket - Loja de Pokémons</title>
+        <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <i class="fas fa-pokeball"></i>
+                    <div>
+                        <h1>PokéMarket</h1>
+                        <span>Capture os melhores Pokémons</span>
+                    </div>
+                </div>
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Carrinho</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="hero">
+            <div class="hero-text">
+                <h2>⚡ Torne-se um Mestre Pokémon!</h2>
+                <p>Adquira os melhores Pokémons raros, lendários e evoluções. Treine com estilo e domine a região.</p>
+                <button class="btn-primary" id="exploreBtn"><i class="fas fa-search"></i> Explorar Pokémons</button>
+            </div>
+
+        </div>
+
+        <div class="filters">
+            <div class="filter-buttons" id="filterGroup">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="fogo">🔥 Fogo</button>
+                <button class="filter-btn" data-filter="água">💧 Água</button>
+                <button class="filter-btn" data-filter="elétrico">⚡ Elétrico</button>
+                <button class="filter-btn" data-filter="planta">🌿 Planta</button>
+                <button class="filter-btn" data-filter="lendário">✨ Lendário</button>
+            </div>
+        </div>
+
+        <div class="pokemon-grid" id="pokemonGrid"></div>
+    </main>
+
+    <footer>
+        <p>© 2026 PokéMarket - Todos os direitos reservados | Gotta Catch 'Em All!</p>
+        <p style="font-size: 0.75rem;">Loja oficial de Pokémons</p>
+    </footer>
+
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2><i class="fas fa-pokeball"></i> Seus Pokémons</h2>
+                <button class="close-cart" id="closeCartBtn">&times;</button>
+            </div>
+            <ul class="cart-items" id="cartItemsList">
+                <li class="empty-cart">Nenhum Pokémon capturado ainda... Adicione alguns ao time!</li>
+            </ul>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalAmount">R$ 0,00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn"><i class="fas fa-trophy"></i> Finalizar captura</button>
+        </div>
+    </div>
+
+        <script src="../js/script.js"></script>
+</body>
+</html>
